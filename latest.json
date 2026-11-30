@@ -1,8 +1,8 @@
 {
-  "version": "0.12.7",
-  "date": "2026-11-27",
-  "notes": "Eigene Farbe für dicke Trennlinien (===): F12 → „Farbe der dicken Trennlinien“ (leer = wie die dünnen)",
-  "windows": { "file": "windows/F12Notes.exe", "sha256": "fc4c09fda7e3421d2c27093c7d1b32a4baa4d2320bee41fab84101167ae7e3cb" },
-  "linux": { "file": "linux/f12notes", "sha256": "34fc9c798dcf8712018327b83bfabafbe446b29648dfeb915a0763ef83b2a682" },
-  "android": { "file": "android/F12Notes.apk", "version": "0.12.7", "sha256": "eef8f8140f0f4b05899b23ff47056462ba381a5f541744c07663c7a0efa0dfcb" }
+  "version": "0.12.8",
+  "date": "2026-11-30",
+  "notes": "Cloud-Anzeige: „wird abgeglichen“ nur noch während einer Übertragung; Getipptes zeigt „Abgleich nach Tipp-Pause“ (Android: Knopfrand bleibt beim Tippen blau)",
+  "windows": { "file": "windows/F12Notes.exe", "sha256": "ff1d37ed25b4ca1dec5d64e275f6c1b92f62add3bb01a9677ad8c4d3d24f8bbd" },
+  "linux": { "file": "linux/f12notes", "sha256": "8aa9bce3358114ad4ddde966deb0db42ce75d7c7704f156799c45ab3293ba4d6" },
+  "android": { "file": "android/F12Notes.apk", "version": "0.12.8", "sha256": "7215d0e52197ca9716e8002db31ffdf98136f3866a546a9c84acbfa914f78098" }
 }
