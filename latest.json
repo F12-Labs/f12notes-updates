@@ -1,8 +1,8 @@
 {
-  "version": "0.13.0",
+  "version": "0.13.1",
   "date": "2026-12-01",
-  "notes": "Sicherungen: einmal am Tag (auch im laufenden Betrieb) und vor dem Überschreiben, im Ordner backup neben der Notiz – die 7 neuesten und je Woche eine der letzten 4 Wochen\nF12 → „Sicherungen anzeigen / wiederherstellen“: einen früheren Stand mit einem Klick zurückholen (PC: Strg+Z macht es rückgängig)",
-  "windows": { "file": "windows/F12Notes.exe", "sha256": "ee8fa23adb2c7b04082110b576c214776597b787477790763eb06e9b7ee7ed59" },
-  "linux": { "file": "linux/f12notes", "sha256": "6352e047e48f2a2e342f968a18e989b142d15e55ac67aa18785f07a5ebca5ad2" },
-  "android": { "file": "android/F12Notes.apk", "version": "0.13.0", "sha256": "4e9df4ac0059aab4c3bafcfc337a7f0082e60a6422a6d0dd358e75ef37b32840" }
+  "notes": "Sicherungen in einem neuen Fenster ansehen (nur lesen): F12 → „Sicherungen“ → Stand wählen → „In neuem Fenster ansehen“ – zum Vergleichen oder Herauskopieren, dort wird nichts gespeichert oder abgeglichen",
+  "windows": { "file": "windows/F12Notes.exe", "sha256": "a207d88ba578411ae481fa5e9073105947a7f527f98a76cd03025d2ad3020729" },
+  "linux": { "file": "linux/f12notes", "sha256": "4acc107f4e1875880eb7769fd32584f623136caebad0fc70d50d4512b628b16b" },
+  "android": { "file": "android/F12Notes.apk", "version": "0.13.1", "sha256": "4416fa79e55a06f3c2c918a7554ff354e9cca29f1df680c2b3df187935786137" }
 }
