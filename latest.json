@@ -1,8 +1,8 @@
 {
-  "version": "0.12.9",
-  "date": "2026-11-30",
-  "notes": "Android: Tippen in großen Notizen um ein Vielfaches schneller (Formatierungen hinter dem Cursor lösten bei jedem Tastendruck tausende Neuberechnungen aus)",
-  "windows": { "file": "windows/F12Notes.exe", "sha256": "f4ea5da83b9e17e61c1fb8a8c0062a7b163d8adf6a59f2b5cc8cc7d36d7006c7" },
-  "linux": { "file": "linux/f12notes", "sha256": "d7388151b6d3f6a3007b60ef9d5a02ad31f33689a30cf4bfd78d7c08d3e0d1ea" },
-  "android": { "file": "android/F12Notes.apk", "version": "0.12.9", "sha256": "34a947e8c5ebed35cf850c5a573f2674eee1c9e81aface361ee70abc3c800327" }
+  "version": "0.13.0",
+  "date": "2026-12-01",
+  "notes": "Sicherungen: einmal am Tag (auch im laufenden Betrieb) und vor dem Überschreiben, im Ordner backup neben der Notiz – die 7 neuesten und je Woche eine der letzten 4 Wochen\nF12 → „Sicherungen anzeigen / wiederherstellen“: einen früheren Stand mit einem Klick zurückholen (PC: Strg+Z macht es rückgängig)",
+  "windows": { "file": "windows/F12Notes.exe", "sha256": "ee8fa23adb2c7b04082110b576c214776597b787477790763eb06e9b7ee7ed59" },
+  "linux": { "file": "linux/f12notes", "sha256": "6352e047e48f2a2e342f968a18e989b142d15e55ac67aa18785f07a5ebca5ad2" },
+  "android": { "file": "android/F12Notes.apk", "version": "0.13.0", "sha256": "4e9df4ac0059aab4c3bafcfc337a7f0082e60a6422a6d0dd358e75ef37b32840" }
 }
