@@ -1,8 +1,8 @@
 {
-  "version": "0.13.2",
+  "version": "0.13.3",
   "date": "2026-12-03",
-  "notes": "Einklappbare Blöcke: verwaiste Blockzeilen (ein „:::“ ohne Anfang oder ein Titel ohne Ende, z.B. nach dem Löschen von Hand) sind rot hinterlegt, am PC mit Hinweis",
-  "windows": { "file": "windows/F12Notes.exe", "sha256": "615eadf636c7f7ce4c8de1d4fa2bcb09ee21352c476c6b3608d02da81324c8a2" },
-  "linux": { "file": "linux/f12notes", "sha256": "2c8af03df27e9335c691a439caed6170d3c07e43d6b052b61abc13a572b7b166" },
-  "android": { "file": "android/F12Notes.apk", "version": "0.13.2", "sha256": "d22a4c83dfbe3ada298314b46fd73f0e4cde4875408223590677d559a75bb923" }
+  "notes": "„Block auflösen“: die Titelzeile bleibt als normaler Text stehen (::: Titel → Titel), nur das ::: am Ende entfällt",
+  "windows": { "file": "windows/F12Notes.exe", "sha256": "3c56059d230b5da4895597c1435ba1c38599bd973d1beab9e9c6b72986103fa6" },
+  "linux": { "file": "linux/f12notes", "sha256": "f6e92e38b185c06b5c7456acb1093d8fda1bfd8eeb1bb78bb0551fe0596c6e2a" },
+  "android": { "file": "android/F12Notes.apk", "version": "0.13.3", "sha256": "388e98dc07dc27770f4252322df77bcca980aea2beaeb0c3c64ef3ffe8fd9329" }
 }
