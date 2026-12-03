@@ -1,8 +1,8 @@
 {
-  "version": "0.13.1",
-  "date": "2026-12-01",
-  "notes": "Sicherungen in einem neuen Fenster ansehen (nur lesen): F12 → „Sicherungen“ → Stand wählen → „In neuem Fenster ansehen“ – zum Vergleichen oder Herauskopieren, dort wird nichts gespeichert oder abgeglichen",
-  "windows": { "file": "windows/F12Notes.exe", "sha256": "a207d88ba578411ae481fa5e9073105947a7f527f98a76cd03025d2ad3020729" },
-  "linux": { "file": "linux/f12notes", "sha256": "4acc107f4e1875880eb7769fd32584f623136caebad0fc70d50d4512b628b16b" },
-  "android": { "file": "android/F12Notes.apk", "version": "0.13.1", "sha256": "4416fa79e55a06f3c2c918a7554ff354e9cca29f1df680c2b3df187935786137" }
+  "version": "0.13.2",
+  "date": "2026-12-03",
+  "notes": "Einklappbare Blöcke: verwaiste Blockzeilen (ein „:::“ ohne Anfang oder ein Titel ohne Ende, z.B. nach dem Löschen von Hand) sind rot hinterlegt, am PC mit Hinweis",
+  "windows": { "file": "windows/F12Notes.exe", "sha256": "615eadf636c7f7ce4c8de1d4fa2bcb09ee21352c476c6b3608d02da81324c8a2" },
+  "linux": { "file": "linux/f12notes", "sha256": "2c8af03df27e9335c691a439caed6170d3c07e43d6b052b61abc13a572b7b166" },
+  "android": { "file": "android/F12Notes.apk", "version": "0.13.2", "sha256": "d22a4c83dfbe3ada298314b46fd73f0e4cde4875408223590677d559a75bb923" }
 }
